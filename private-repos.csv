@@ -1,0 +1,7 @@
+Repo,Today,Suggested action
+https://github.com/FChecklist/marketing-ledger,Private,"Scan for secrets, move any to env/secret store, then make public (your decision per repo)"
+https://github.com/FChecklist/ledger-reports,Private,"Scan for secrets, move any to env/secret store, then make public (your decision per repo)"
+https://github.com/FChecklist/corporate-push,Private,"Scan for secrets, move any to env/secret store, then make public (your decision per repo)"
+https://github.com/FChecklist/api-hub,Private,"Scan for secrets, move any to env/secret store, then make public (your decision per repo)"
+https://github.com/FChecklist/games-ai-gateway,Private,"Scan for secrets, move any to env/secret store, then make public (your decision per repo)"
+https://github.com/FChecklist/lucifer-site,Private,"Scan for secrets, move any to env/secret store, then make public (your decision per repo)"
